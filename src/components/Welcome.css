@@ -1,0 +1,53 @@
+.welcome {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.welcome-content {
+  text-align: center;
+  max-width: 400px;
+}
+
+.welcome-title {
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: #2d2d2d;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.welcome-subtitle {
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.welcome-description {
+  font-size: 1rem;
+  color: #888;
+  margin-bottom: 3rem;
+  line-height: 1.7;
+}
+
+.welcome-button {
+  background: #8b9a8f;
+  color: white;
+  padding: 1rem 3rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+}
+
+.welcome-button:hover {
+  background: #7a8a7e;
+  transform: translateY(-1px);
+}
+
+.welcome-button:active {
+  transform: translateY(0);
+}

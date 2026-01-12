@@ -1,0 +1,108 @@
+.amount-input {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.amount-content {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.amount-title {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #2d2d2d;
+  margin-bottom: 0.75rem;
+}
+
+.amount-description {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.amount-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.amount-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.amount-currency {
+  font-size: 2.5rem;
+  color: #888;
+  margin-right: 0.5rem;
+  font-weight: 300;
+}
+
+.amount-field {
+  font-size: 3rem;
+  font-weight: 300;
+  text-align: center;
+  border: none;
+  border-bottom: 2px solid #e0e0e0;
+  padding: 0.5rem 0;
+  width: 200px;
+  color: #2d2d2d;
+  transition: border-color 0.2s ease;
+}
+
+.amount-field:focus {
+  border-bottom-color: #8b9a8f;
+}
+
+.amount-field::placeholder {
+  color: #ccc;
+}
+
+.amount-button {
+  background: #8b9a8f;
+  color: white;
+  padding: 1rem 3rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+  align-self: center;
+}
+
+.amount-button:hover:not(:disabled) {
+  background: #7a8a7e;
+  transform: translateY(-1px);
+}
+
+.amount-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.amount-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.amount-secondary {
+  background: transparent;
+  color: #666;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.amount-secondary:hover {
+  color: #2d2d2d;
+  border-color: rgba(0,0,0,0.15);
+}

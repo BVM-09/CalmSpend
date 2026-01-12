@@ -1,0 +1,99 @@
+.feedback-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  padding: 2rem;
+  backdrop-filter: blur(2px);
+}
+
+.feedback-modal {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feedback-modal-content {
+  text-align: center;
+}
+
+.feedback-title {
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #2d2d2d;
+  margin-bottom: 0.75rem;
+}
+
+.feedback-subtitle {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.feedback-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.feedback-button {
+  flex: 1;
+  padding: 1.5rem 1rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.feedback-button-worth {
+  background: #f0f7f0;
+  color: #2d2d2d;
+}
+
+.feedback-button-worth:hover {
+  background: #e0ede0;
+  transform: translateY(-2px);
+}
+
+.feedback-button-regret {
+  background: #f7f0f0;
+  color: #2d2d2d;
+}
+
+.feedback-button-regret:hover {
+  background: #ede0e0;
+  transform: translateY(-2px);
+}
+
+.feedback-emoji {
+  font-size: 2rem;
+}
+
+.feedback-label {
+  font-size: 0.95rem;
+  font-weight: 400;
+}

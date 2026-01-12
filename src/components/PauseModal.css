@@ -1,0 +1,102 @@
+.pause-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  padding: 2rem;
+  backdrop-filter: blur(4px);
+}
+
+.pause-modal {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pause-modal-content {
+  text-align: center;
+}
+
+.pause-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.7;
+}
+
+.pause-title {
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #2d2d2d;
+  margin-bottom: 1.5rem;
+}
+
+.pause-message {
+  font-size: 1.1rem;
+  color: #2d2d2d;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.pause-message strong {
+  font-weight: 400;
+  color: #2d2d2d;
+}
+
+.pause-submessage {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.pause-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.pause-button {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.pause-button-cancel {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.pause-button-cancel:hover {
+  background: #e8e8e8;
+}
+
+.pause-button-continue {
+  background: #8b9a8f;
+  color: white;
+}
+
+.pause-button-continue:hover {
+  background: #7a8a7e;
+}
